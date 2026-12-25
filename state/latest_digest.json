@@ -1,122 +1,186 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:41:36.220124+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:22:40.716700+00:00",
   "prices": {
-    "BA": {
-      "last": 160.5,
-      "low": 150.17,
-      "high": 173.57
+    "AMD": {
+      "last": 481.1,
+      "low": 406.03,
+      "high": 512.84
     },
-    "LMT": {
-      "last": 610.45,
-      "low": 568.3,
-      "high": 627.11
+    "FCX": {
+      "last": 51.18,
+      "low": 47.79,
+      "high": 54.06
     },
-    "RTX": {
-      "last": 205.63,
-      "low": 194.77,
-      "high": 206.26
+    "NVDA": {
+      "last": 141.83,
+      "low": 119.22,
+      "high": 156.42
+    },
+    "RKLB": {
+      "last": 56.44,
+      "low": 47.02,
+      "high": 61.12
+    },
+    "SCCO": {
+      "last": 142.69,
+      "low": 133.0,
+      "high": 152.71
+    },
+    "TECK": {
+      "last": 48.56,
+      "low": 47.24,
+      "high": 57.24
+    },
+    "TSM": {
+      "last": 348.11,
+      "low": 317.41,
+      "high": 377.15
     }
   },
   "items": [
     {
       "n": 1,
       "theme": "space",
-      "topic": "satellite",
-      "country": "",
-      "headline": "Xona Space Systems delays service after test satellite anomaly",
-      "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
-      "scifi_hook": "A private firm\u2019s navigation satellite glitches but vows to launch commercial positioning service next year.",
-      "eli5": "Xona\u2019s test satellite had a software problem, but the company still plans to offer space\u2011based navigation soon.",
-      "why": "Successful commercial PNT could reduce reliance on ground\u2011based GPS.",
+      "topic": "exploration",
+      "country": "US",
+      "headline": "ISS coolant pump replacement delayed by stuck ammonia line connector",
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+      "scifi_hook": "Astronauts wrestle a frozen ammonia valve in space, postponing the pump swap.",
+      "eli5": "A connector on the space station's cooling system got stuck, so the repair was paused.",
+      "why": "It shows how fragile on\u2011orbit hardware can impact station operations.",
       "tickers": [],
-      "proxy_note": "Xona Space Systems is private",
+      "proxy_note": "",
       "bias": "n/a",
       "rationale": "",
-      "confidence": "low",
-      "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
-      "source": "payloadspace.com",
-      "text": "If there is one thing everyone in the space industry can agree on, it\u2019s that space is hard. Xona Space Systems is no exception. The commercial PNT provider recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. Despite the setbacks, the company says it\u2019s still on track to begin commercial service in the middle of next year\u2014backed by a $250M Series D that closed in October. \u201cSpace is hard, and we\u2019re doing a hard thing,\u201d Xona cofounder and SVP of Engineering Adrien Perkins told Payload. \u201cWe\u2019re trying to bring a commercial mindset to navigation, and we think it\u2019s important to be transparent about what that process takes.\u201d End of the road: Xona launched Pulsar-0 in June 2025 to get its signal into customers\u2019 hands\u2014from conducting field demos beside a jammer, to providing reception inside buildings. After 100+ customer demos and nearly 1,000 transmissions, Perkins said the satellite \u201cexceeded expectations of what we initially set forth,\u201d and the team declared mission success in June 2026. Not one to let a good satellite go to waste, the team kept pushing Pulsar-0, adding features along the way. During one of those software updates, the navigation payload experienced an anomaly that impacted its service. Xona still controls the satellite, but decided to end its extended mission and is working to bring it down. Lost signal: In October, Xona launched four operational Pulsar sats\u2014built by Ectro (formerly Aeros"
+      "confidence": "high",
+      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "source": "spaceflightnow.com",
+      "text": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk work outside the space station Dec,. 24, 2026 to replace a failed coolant pump. Image: NASA. Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk to replace a failed coolant pump. But they were unable to disconnect one of four ammonia lines as required, despite whacking the connector with a socket wrench and even using a crowbar in an attempt to pry it open. Four hours into the spacewalk, flight controllers reluctantly opted to delay additional attempts until an already planned spacewalk Saturday, after more extended troubleshooting on the ground to come up with a better way to free the stuck connector. In the meantime, the spacewalkers \u2014 NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk \u2014 were told to carry out other \u201cget ahead\u201d preparations for the pump swap out before calling it a day. Floating in the station\u2019s outer airlock, the astronauts switched their spacesuits to battery power at 7:22 a.m. EST, officially kicking off the year\u2019s 10th spacewalk, the 287th since ISS assembly began in 1998. \u201cHey guys, I think I speak for all of us here where we\u2019re singing all we want for Christmas is a new pump module, but we\u2019ll settle for removing a failed pump module,\u201d astronaut Luke Delaney radioed the spacewalkers before they floated out of the airlock. \u201cIf you can make that happen, we\u2019d appreciate it.\u201d \u201cThanks, Luke,\u201d one of t"
     },
     {
       "n": 2,
-      "theme": "minerals",
-      "topic": "water",
-      "country": "CL",
-      "headline": "Anglo American faces copper mine spill crisis in Chile",
-      "title": "Anglo American CEO due in Chile today as spill crisis grows",
-      "scifi_hook": "A massive copper\u2011mine spill pours contaminated water into Santiago\u2019s river system, prompting emergency measures.",
-      "eli5": "Heavy snow melt caused a spill at a Chilean copper mine, sending polluted water into a river used for drinking.",
-      "why": "Water contamination threatens local communities and agriculture.",
-      "tickers": [],
-      "proxy_note": "",
-      "bias": "n/a",
-      "rationale": "",
-      "confidence": "low",
-      "link": "https://www.mining.com/anglo-american-ceo-due-in-chile-today-as-spill-crisis-grows/",
-      "source": "mining.com",
-      "text": "Anglo American (LON: AAL) chief executive Duncan Wanblad is expected to arrive in Chile on Tuesday after President Jos\u00e9 Antonio Kast asked him to explain a series of spills at the Los Bronces copper mine and commit resources to the cleanup. Mining Minister Daniel Mas told reporters late Monday that Anglo had informed him of Wanblad\u2019s travel plans and that authorities were still waiting to confirm a meeting, local paper La Tercera reported . The spills began Nov. 25, sending contaminated water into the San Francisco stream, a tributary of Santiago\u2019s Mapocho River. Water utility Aguas Andinas switched Las Condes, Lo Barnechea and Vitacura to alternative sources and said tap water remained safe. Authorities also suspended irrigation withdrawals to protect crops from contamination. Anglo said it stopped the discharges shortly before midnight on Sunday and attributed the spills to runoff from melting snow after record snowfall in the Andes. Wanblad pledged a full investigation . Sediment carried by seasonal snowmelt typically turns the Mapocho River brown in Santiago, while metals in the water give the adjacent flow its turquoise hue. ( Courtesy of: Ver\u00f3nica Kompatzki | MINING.COM. ) Mas warned that the emergency was still uncontained. The P\u00e9rez Caldera pond, which Anglo has been using to hold contaminated water, was about 97% full, and mining safety officials ordered the company to stop sending liquid there on Tuesday. Mas said snowmelt could peak between Jan. 10 and 15 and overw"
-    },
-    {
-      "n": 3,
-      "theme": "tech",
-      "topic": "astronomy",
-      "country": "",
-      "headline": "Simulations suggest outer solar system delivered half of Earth\u2019s mercury",
-      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
-      "scifi_hook": "New models show distant asteroids may have seeded Earth with most of its mercury.",
-      "eli5": "Computer studies say half the mercury on Earth likely came from space rocks formed far beyond the inner planets.",
-      "why": "Understanding element delivery informs planetary formation theories.",
-      "tickers": [],
-      "proxy_note": "",
-      "bias": "n/a",
-      "rationale": "",
-      "confidence": "low",
-      "link": "https://phys.org/news/2026-12-asteroid-samples-earth-mercury-outer.html",
-      "source": "phys.org",
-      "text": "Most of the rock that built Earth came from the inner solar system. Yet material from much farther out could have supplied roughly half of Earth's mercury, new simulations suggest."
-    },
-    {
-      "n": 4,
-      "theme": "earth",
-      "topic": "ecosystems",
-      "country": "",
-      "headline": "2026 review highlights new protected lands and historic sites",
-      "title": "2026 REWIND - Outdoors and conservation: Lands, historic properties among places protected - Greenville Journal",
-      "scifi_hook": "Across the region, dozens of natural areas and historic properties receive official protection this year.",
-      "eli5": "In 2026 many parks, wildlife habitats, and old buildings were officially saved from development.",
-      "why": "Protected areas preserve biodiversity and cultural heritage.",
-      "tickers": [],
-      "proxy_note": "",
-      "bias": "n/a",
-      "rationale": "",
-      "confidence": "low",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMDlPYUQwdUtTMzZTb0NvR055MXM4bmlXQXpaeUVfWUZ3RUdidVZkN3ZXNnFqMkhVSFVHakdCLUFSQ09fM2JwUkRxbzNFSVJfV2ZONUJGdnQwQV96SW9POWN0Y0poUVR4aUU4ZkVObTItVE5acmRZQjFZTFJpdGI0Z2VMNnp2Zm9malE4QUdqVHlWQUtuR1cxTWJPMnZaaHdJaEZ3dHFJZm1ZUW4xSjc5TWRvb3l6alZnVHl3ZGtDWElSZ3F2dXBQMnp5TlotUlh0dEZv?oc=5",
-      "source": "Greenville Journal",
-      "text": "2026 REWIND - Outdoors and conservation: Lands, historic properties among places protected Greenville Journal"
-    },
-    {
-      "n": 5,
-      "theme": "society",
-      "topic": "society",
-      "country": "IR",
-      "headline": "Iran threatens to break US naval blockade in Strait of Hormuz",
-      "title": "Iran vows to break US naval blockade in Strait of Hormuz",
-      "scifi_hook": "Iran vows to shatter the US naval chokehold with coordinated missile strikes.",
-      "eli5": "Iran says it will use many missiles to force US ships out of the Hormuz Strait.",
-      "why": "It could heighten regional tensions and boost demand for naval defense systems.",
+      "theme": "space",
+      "topic": "defense",
+      "country": "US",
+      "headline": "US confirms deployment of space\u2011based weapons as Europe ramps up in\u2011orbit defense",
+      "title": "Top 5 of 2026: National Security",
+      "scifi_hook": "The United States places weapons in orbit while Europe funds its own space\u2011combat fleet.",
+      "eli5": "The US says it has put weapons up in space to protect ground troops, and Europe is buying similar systems.",
+      "why": "It marks a new era of military spending for space capabilities.",
       "tickers": [
-        "LMT",
-        "RTX",
-        "BA"
+        "RKLB"
       ],
       "proxy_note": "",
       "bias": "up",
-      "rationale": "defense firms may see increased orders",
+      "rationale": "defense spending boost",
       "confidence": "medium",
-      "link": "https://news.cgtn.com/news/2026-12-22/Iran-vows-to-break-US-naval-blockade-in-Strait-of-Hormuz-1T4G2X9sQUg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "link": "https://payloadspace.com/top-5-of-2026-national-security/",
+      "source": "payloadspace.com",
+      "text": "2026 was a turning point when it came to the militarization of space, with the US confirming publicly in September that the country has deployed weapons in space that are designed to defend terrestrial troops. From Golden Dome to dogfighting in space to international actors ensuring they\u2019re protected in orbit, here are some of our top national security stories of the year. Spending spree: European organizations and companies began investing to beef up their in-space defense posture. While the announcements followed a Russian spy sat\u2019s close approach of an ICEYE spacecraft, officials said the idea was nothing new\u2014and now years of conversations on the subject were turning to action. Forget about the price tag: Golden Dome chief Gen. Michael Guetlein got to add his perspective to the back-and-forth over the missile defense system\u2019s cost at Payload and Tectonic\u2019s Inside the Dome event in May. While we\u2019ve yet to see a solid price for the program, that dollar figure will become even more important in 2027 as Democrats figure out what\u2014if any\u2014pieces of the program they want to fund. Stalking prey: Two years after the Space Force tapped competitors for its VICTUS HAZE, the tactically responsive space mission finally launched this year , sending spacecraft from Rocket Lab and True Anomaly into orbit for a game of high-risk hide and seek. As part of the mission, True Anomaly said it became the first to pursue an evading target in orbit. Q&A: In 2025, ESA established the ESA Directorate "
+    },
+    {
+      "n": 3,
+      "theme": "minerals",
+      "topic": "mining",
+      "country": "",
+      "headline": "Copper sector faces $332\u202fbillion investment gap as prices fall",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide - CNBC",
+      "scifi_hook": "A massive funding shortfall threatens future copper mines despite sliding market prices.",
+      "eli5": "Copper companies need hundreds of billions more money to build new mines, but prices are dropping.",
+      "why": "Insufficient capital could constrain supply for electrification and infrastructure.",
+      "tickers": [
+        "FCX",
+        "SCCO",
+        "TECK"
+      ],
+      "proxy_note": "",
+      "bias": "down",
+      "rationale": "copper capex shortfall",
+      "confidence": "low",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5",
+      "source": "CNBC",
+      "text": "Copper faces a $332 billion mining investment gap even as prices slide CNBC"
+    },
+    {
+      "n": 4,
+      "theme": "tech",
+      "topic": "ai",
+      "country": "",
+      "headline": "Molmo2 open\u2011source model sets new benchmark for video object tracking",
+      "title": "Molmo2 Achieves State-of-the-Art Open-Source Video and Image Understanding with 7 New Datasets",
+      "scifi_hook": "An open\u2011source AI now sees and follows objects in video better than any commercial system.",
+      "eli5": "A new free AI model can watch videos and accurately spot and follow things, beating private rivals.",
+      "why": "Advances could accelerate AI adoption across industries needing visual intelligence.",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "TSM"
+      ],
+      "proxy_note": "",
+      "bias": "up",
+      "rationale": "AI model demand",
+      "confidence": "medium",
+      "link": "https://quantumzeitgeist.com/datasets-molmo2-achieves-state-art-open/",
+      "source": "quantumzeitgeist.com",
+      "text": "Researchers have developed Molmo2, a new family of open-source video and language models, alongside seven novel datasets, that demonstrably excels at accurately identifying and tracking objects within videos , a capability currently lacking even in leading proprietary systems."
+    },
+    {
+      "n": 5,
+      "theme": "earth",
+      "topic": "climate",
+      "country": "",
+      "headline": "Earth records its hottest November by a wide margin",
+      "title": "Earth just experienced its warmest November on record by a wide margin - ABC News - Breaking News, Latest News and Videos",
+      "scifi_hook": "The planet just set a new heat record for November, shattering past temperatures.",
+      "eli5": "November was hotter than any previous November on record worldwide.",
+      "why": "It shows accelerating global warming and its growing impact.",
+      "tickers": [],
+      "proxy_note": "",
+      "bias": "n/a",
+      "rationale": "",
+      "confidence": "high",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaV9USHNrUXZfVWxvdkpTb01VZmFqd2FRWDNuV0I1eHRtSWRUN01kOHdxaHpiVndxdzVLUTZzcU1fbWZ2WkF5VkZUd3hyQWJPTjFKR2l4SWNiRTF6MVNFOFRvdFEwYy15T0NsYU5QMFFtVXZ3cm1KWDNTYzVPYlVKdlA1WU5jd3czZTFURWpydVJOQdIBlwFBVV95cUxPenJ5TnFTVDlyV0tIdUZHOUpJbkVTSktXWXJQODA4bmdDWmR6RldjY0NJTm1FbEl4b0EyaHA1TU1FbUJsNHFTZWJOaWVONW1SMUN4c0pkNUc2ZXFUcjU0T2ZXNEszNkpDczlNVll1OENxc2xSdXE0ekg1bzJySVdCaENjQkM5Nk41WWF2TGRKUUtfc0tTaXd3?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "text": "Earth just experienced its warmest November on record by a wide margin ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+      "n": 6,
+      "theme": "earth",
+      "topic": "weather",
+      "country": "US",
+      "headline": "Insurers applaud new weather\u2011forecasting legislation",
+      "title": "Insurers welcome passage of weather forecasting bill - Business Insurance",
+      "scifi_hook": "A new law forces the government to deliver more accurate storm predictions for insurers.",
+      "eli5": "The bill requires better weather forecasts to help insurance companies price risk.",
+      "why": "Improved forecasts can lower insurance payouts after severe weather.",
+      "tickers": [],
+      "proxy_note": "",
+      "bias": "n/a",
+      "rationale": "",
+      "confidence": "high",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmVuRV90TE56SmRaWVdfWDdZN1JoRDgyOFhtbTA3WEp5eXpFMWtYWXpzWHBQekRtb2F4UGpTRmpRRGJxRE5HcWV1blBGMVhZdmhrSVk4OXBIQmY0VlJjQ3hfbDFYeW04SXpNNkVHdGVDMkljMUJReTlBNlpJa2hGVThtWmM0MllRN2JySEFhbHM?oc=5",
+      "source": "Business Insurance",
+      "text": "Insurers welcome passage of weather forecasting bill Business Insurance"
+    },
+    {
+      "n": 7,
+      "theme": "society",
+      "topic": "policy",
+      "country": "US",
+      "headline": "US export restrictions on chips could decide AI race",
+      "title": "Can US restriction on chips decide the AI race?",
+      "scifi_hook": "Washington's new export rules could tip the balance of global artificial intelligence development.",
+      "eli5": "The US is limiting chip sales and cloud access to China, which may slow Chinese AI progress.",
+      "why": "Restricting key technology can shift AI leadership toward the United States.",
+      "tickers": [],
+      "proxy_note": "",
+      "bias": "n/a",
+      "rationale": "",
+      "confidence": "high",
+      "link": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
       "source": "news.cgtn.com",
-      "text": "Iran's Islamic Revolutionary Guard Corps (IRGC) said on Monday that the country will soon break the US naval blockade through joint, multi-pronged operations, according to the semi-official Tasnim news agency. IRGC spokesman Hossein Mohebbi made the remarks at a press conference, arguing that Washington will soon realize deploying aircraft carriers as part of its economic siege on Iran has been a waste of money. He dismissed US threats as lacking credibility and suggested Washington could stage a \"theatrical\" strike to claim a win. Mohebbi warned that any aggression against Iranian territory would be met with a \"crushing\" response. He also said Iran had launched 500 missiles in the past week alone, saying missile stockpiles were not being depleted as production is ongoing. \"We are continuously increasing the destructive power of our missiles and upgrading their technology to enable them to bypass enemy air defenses,\" Mohebbi added. He further warned that any country hosting US military bases that takes action against Iran would face a harsh response. Iran tightened its grip on the Strait of Hormuz on February 28, barring safe passage to US- and Israeli-affiliated vessels following their joint strikes on Iranian territory. Washington has also imposed a naval blockade and stepped up economic pressure on Iran through new sanctions as well as land and aerial restrictions."
+      "text": "Washington's new export package reaches beyond hardware into cloud access and end-user tracing. The Senate had already cleared it. The House has passed the package overwhelmingly. Chinese Ministry of Foreign Affairs vows firm countermeasures. The question is not whether the United States can restrict exports. It is whether restriction can decide the AI race. CGTN's Liu Jiaxin discussed with experts of the AI industry, to learn about the impact of the latest US chip restrictions on China."
     }
   ]
 }
